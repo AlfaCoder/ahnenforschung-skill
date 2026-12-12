@@ -1,0 +1,18 @@
+{
+  "name": "ahnenforschung-skill",
+  "owner": {
+    "name": "Dave Foksa",
+    "url": "https://ahnenforschung-mit-ki.de"
+  },
+  "description": "Skill für Familienforschung in Deutschland und Polen / Genealogy skill for Germany and Poland",
+  "plugins": [
+    {
+      "name": "ahnenforschung-mit-ki",
+      "source": "./",
+      "description": "Familienforschung in Deutschland und Polen mit Claude: Quellen, Archive, alte Schriften, Belege mit Fundstelle.",
+      "version": "1.0.0",
+      "category": "research",
+      "homepage": "https://ahnenforschung-mit-ki.de"
+    }
+  ]
+}

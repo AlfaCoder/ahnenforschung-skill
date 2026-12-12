@@ -1,0 +1,28 @@
+{
+  "name": "ahnenforschung-mit-ki",
+  "displayName": "Ahnenforschung (Genealogie Deutschland und Polen)",
+  "version": "1.0.0",
+  "description": "Familienforschung in Deutschland und Polen mit Claude: Kirchenbücher, Standesamt, Archive und Datenbanken, alte Schriften lesen, jede Angabe mit Fundstelle und Status. Genealogy research for Germany and Poland.",
+  "author": {
+    "name": "Dave Foksa",
+    "url": "https://ahnenforschung-mit-ki.de"
+  },
+  "homepage": "https://ahnenforschung-mit-ki.de",
+  "repository": "https://github.com/AlfaCoder/ahnenforschung-skill",
+  "license": "MIT",
+  "keywords": [
+    "genealogy",
+    "ahnenforschung",
+    "familienforschung",
+    "family-history",
+    "kirchenbuch",
+    "parish-registers",
+    "germany",
+    "poland",
+    "kurrent",
+    "archives"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://ahnenforschung-mit-ki.de",
+  "supportUrl": "https://github.com/AlfaCoder/ahnenforschung-skill/issues"
+}

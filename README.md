@@ -60,6 +60,16 @@ Der Skill besteht nur aus Text (Anleitung und Nachschlagedateien). Er enthält k
 - **Nutzungsbedingungen der Portale** (Archion, FamilySearch, Ancestry, Archive) gelten unabhängig vom Skill: keine Massenabfragen, keine Weitergabe von Scans ohne Erlaubnis.
 - Der Skill ist keine Rechtsberatung; Angaben zu Fristen und Auskunftsrechten vor Anträgen beim Amt prüfen.
 
+## Tests (Evals)
+
+Im Ordner `evals/` liegen zehn Testfälle mit erfundenen Namen. Sie prüfen, ob Claude mit dem Skill nach den Regeln arbeitet: Status belegt/überliefert/vermutet, keine erfundenen Quellen, Register nicht als Negativbeweis, Unleserliches nicht raten, Umwege statt „Linie endet“, KI-Angaben prüfen, Lebende schützen, Akt übersetzen und aufschlüsseln, Entwurf statt Versand. Ein Fall prüft, dass der Skill bei einer fachfremden Frage nicht anspringt.
+
+```
+claude plugin eval . --judge-model sonnet --threshold 0.8
+```
+
+Jeder Fall läuft dreimal mit und dreimal ohne Skill. Stand 13.12.2026 (Version 1.0.1): alle zehn Fälle bestanden, mit Skill im Schnitt deutlich bessere Antworten als ohne. Ein voller Lauf kostet etwa 10 US-Dollar Modellnutzung.
+
 ## Fehlerbehebung
 
 - **Skill wird nicht benutzt:** In claude.ai unter Customize → Skills prüfen, ob er eingeschaltet ist. In Claude Code mit `/plugin` nachsehen, ob das Plugin aktiv ist und Fehler meldet.

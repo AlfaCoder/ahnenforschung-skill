@@ -10,7 +10,7 @@
       "name": "ahnenforschung-mit-ki",
       "source": "./",
       "description": "Familienforschung in Deutschland und Polen mit Claude: Quellen, Archive, alte Schriften, Belege mit Fundstelle.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "category": "research",
       "homepage": "https://ahnenforschung-mit-ki.de"
     }

@@ -1,7 +1,7 @@
 {
   "name": "ahnenforschung-mit-ki",
   "displayName": "Ahnenforschung (Genealogie Deutschland und Polen)",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Familienforschung in Deutschland und Polen mit Claude: Kirchenbücher, Standesamt, Archive und Datenbanken, alte Schriften lesen, jede Angabe mit Fundstelle und Status. Genealogy research for Germany and Poland.",
   "author": {
     "name": "Dave Foksa",
